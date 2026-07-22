@@ -105,3 +105,53 @@
         width: 100%;
     }
 }
+
+.menu-container {
+    display: none;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 1.25rem;
+    }
+
+    #header-name {
+        font-size: 1.4rem;
+        letter-spacing: 0.15rem;
+    }
+
+    .menu-container {
+        display: block;
+        font-size: 1.8rem;
+        cursor: pointer;
+    }
+
+    .nav-container {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: black;
+        display: none;
+        padding: 1rem 0;
+    }
+
+    .nav-container.active {
+        display: block;
+    }
+
+    #nav-section-list {
+        flex-direction: column;
+        gap: 1.2rem;
+        align-items: center;
+    }
+
+    #nav-section-list li a {
+        font-size: 0.95rem;
+    }
+}

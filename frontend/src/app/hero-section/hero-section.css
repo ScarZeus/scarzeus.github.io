@@ -124,3 +124,61 @@
 }
 
 
+@media (max-width: 768px) {
+
+    .hero-section {
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        padding: 2rem 1.5rem;
+        min-height: 100vh;
+        height: auto;
+        text-align: center;
+    }
+
+    .hero-text-container {
+        line-height: 1.8rem;
+        letter-spacing: 0.08rem;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-greeting {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    #hero-name {
+        font-size: 2.2rem;
+        line-height: 2.8rem;
+        letter-spacing: 0.15rem;
+    }
+
+    #hero-description {
+        font-size: 1rem;
+        line-height: 1.6rem;
+        margin-top: 1rem;
+    }
+
+    #hero-slogan {
+        font-size: 0.9rem;
+        line-height: 1.4rem;
+        margin-top: 0.75rem;
+    }
+
+    .hero-image-container {
+        width: 240px;
+        height: 240px;
+        padding: 6px;
+    }
+
+    .hero-image-container:hover {
+        transform: none;
+    }
+}
+

@@ -15,7 +15,7 @@ export default function NavBar() {
     return (
         <header className="w-full bg-white border-b-4 border-black relative z-50">
 
-            <div className="flex justify-between items-center px-6 md:px-12 lg:px-20 py-5">
+            <div className="flex justify-between items-center px-6 md:px-12 lg:px-20 py-4">
 
                
                 <a href="#home" className="flex items-center gap-2">

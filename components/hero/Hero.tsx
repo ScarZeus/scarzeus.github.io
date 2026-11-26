@@ -77,7 +77,7 @@ export default function Hero() {
  
     <div className="text-center mt-3">
         <h3 className="text-2xl sm:text-3xl font-black uppercase tracking-tight">
-            Kevin Gladson
+            Kevin Gladson K
         </h3>
 
         <p className="text-xs font-bold uppercase tracking-widest mt-1">
